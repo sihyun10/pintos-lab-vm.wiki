@@ -105,3 +105,23 @@ return frame;
 ```
 
 새로 생성한 `frame`을 반환해준다.  
+
+---
+
+### 왜 `palloc_get_page()`를 먼저 호출하고, 그 다음에 `malloc()`을 호출할까?  
+
+`palloc_get_page()`는 실제 물리 메모리 한 페이지를 요청한다.  
+이 경우 한정된 `user pool`에서 나오는 것이기에 실패할 수 있다.  
+
+`malloc()`은 커널 힙 영역에서 메모리 구조체 공간을 할당한다.  
+의미없이 할당될 수 있는 가능성이 있다.  
+
+```c
+struct frame *frame = malloc(sizeof(struct frame));
+void *kva = palloc_get_page(PAL_USER);
+```
+
+`malloc()` 할당 성공 ➔ `palloc_get_page()`가 실패해서 NULL 반환하면   
+`frame` 포인터만 메모리에 남고 사용되지 않게 된다.  
+ 
+따라서 메모리가 낭비될 수 있기 때문에 `palloc_get_page()`부터 검사하고, `malloc()`을 진행한다.
