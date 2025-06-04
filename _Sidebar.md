@@ -1,4 +1,9 @@
 ## 🙊 Sihyun's work  
+
+### [개념]  
+
+* [Virtual Memory (가상 메모리)](https://github.com/sihyun10/pintos-lab-vm/wiki/Virtual-Memory-(%EA%B0%80%EC%83%81-%EB%A9%94%EB%AA%A8%EB%A6%AC))
+
 ### [**Memory Management**]  
 
 #### 1. Supplemental_pate_table 
