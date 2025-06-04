@@ -51,7 +51,7 @@ vm_do_claim_page(struct page *page)
 ```
 
 1. 새로운 물리 프레임을 할당받는다. (`struct frame *frame = vm_get_frame();`)  
-2. 프레임과 페이지 사이의 연결 관계 설정 (`frame->page = page; page->frame = frame`)  
+2. 프레임과 페이지 사이의 연결 관계 설정 (`frame->page = page; page->frame = frame;`)  
 3. 현재 스레드의 페이지 테이블(`pml4`)에 `VA`->`PA` 매핑을 추가   
   3-1. 매핑 실패 시 `false` 반환  
 4. 디스크에서 실제 데이터를 메모리로 불러오는 작업 (`swap in`)  
