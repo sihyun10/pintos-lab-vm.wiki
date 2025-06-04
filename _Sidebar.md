@@ -18,4 +18,8 @@
 
 * [vm_get_frame()](https://github.com/sihyun10/pintos-lab-vm/wiki/vm_get_frame())  
 * [vm_do_claim_page()](https://github.com/sihyun10/pintos-lab-vm/wiki/vm_do_claim_page())  
-* [vm_claim_page()](https://github.com/sihyun10/pintos-lab-vm/wiki/vm_claim_page())
+* [vm_claim_page()](https://github.com/sihyun10/pintos-lab-vm/wiki/vm_claim_page())  
+
+---
+
+### [**Anonymous Page**]
