@@ -23,4 +23,6 @@
 
 ---
 
-### [**Anonymous Page**]
+### [**Anonymous Page**]  
+
+* [vm_alloc_page_with_initializer()](https://github.com/sihyun10/pintos-lab-vm/wiki/vm_alloc_page_with_initializer())
