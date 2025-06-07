@@ -47,7 +47,7 @@ load_segment (struct file *file, off_t ofs, uint8_t *upage,
 
 ---
 
-### `lazy_load_segment()`에 넘겨줄 `aux` 구조체 정의 및 초기화  
+### 1. `lazy_load_segment()`에 넘겨줄 `aux` 구조체 정의 및 초기화  
 
 ```c
     struct load_info *info = (struct load_info *)malloc(sizeof(struct load_info));
@@ -61,6 +61,8 @@ load_segment (struct file *file, off_t ofs, uint8_t *upage,
 #### 먼저, `lazy load` 방식이란??   
 `lazy loading`은 실행 시점에 모든 페이지를 메모리에 다 올리는게 아니라,  
 실제로 접근할 때(`page fault`가 발생할 때) 파일에서 필요한 데이터를 읽어서 메모리에 올리는 방식이다.  
+
+<br>  
 
 #### **왜 `aux` 구조체가 필요할까?**  
 
@@ -82,6 +84,7 @@ bool vm_alloc_page_with_initializer(enum vm_type type, void *upage, bool writabl
 
 나중에 `lazy_load_segment()`가 파일에서 데이터를 읽을 때, 정확히 그 정보로 로딩할 수 있도록 준비하는 단계이다.  
 
+<br>  
 
 #### 왜 `malloc()`을 쓸까?  
 
@@ -96,7 +99,7 @@ struct load_info *info = (struct load_info *)malloc(sizeof(struct load_info));
 
 ---
 
-### `aux`를 `vm_alloc_page_with_initializer()`에 넘겨준다   
+### 2. `aux`를 `vm_alloc_page_with_initializer()`에 넘겨준다   
 우리가 구현해둔 `aux`구조체인 `info`를 인자로 넘겨준다.
 
 ```c
