@@ -25,4 +25,7 @@
 
 ### [**Anonymous Page**]  
 
-* [vm_alloc_page_with_initializer()](https://github.com/sihyun10/pintos-lab-vm/wiki/vm_alloc_page_with_initializer())
+#### Page Initialization with Lazy Loading
+* [vm_alloc_page_with_initializer()](https://github.com/sihyun10/pintos-lab-vm/wiki/vm_alloc_page_with_initializer())   
+#### Lazy Loading for Executable
+* [load_segment()](https://github.com/sihyun10/pintos-lab-vm/wiki/load_segment())
