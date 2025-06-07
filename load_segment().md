@@ -165,3 +165,8 @@ load_segment(struct file *file, off_t ofs, uint8_t *upage,
   return true;
 }
 ```
+
+- 각 페이지마다 file, ofs, read_bytes(읽을 바이트 수), zero_bytes를 담은 load_info 구조체 생성
+- vm_alloc_paeg_with_initializer()를 통해 lazy_load_segment를 등록
+- 페이지 단위로 상태 갱신 처리 (read_bytes, zero_bytes, upage, ofs)
+- 메모리 할당 실패 시 info 구조체 메모리 해제 추가 (free(info))
