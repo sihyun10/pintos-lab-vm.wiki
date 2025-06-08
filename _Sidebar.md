@@ -33,4 +33,7 @@
 * [load_segment() ~ lazy_load_segment() 까지 연결되는 흐름](https://github.com/sihyun10/pintos-lab-vm/wiki/load_segment()-~-lazy_load_segment()-%EA%B9%8C%EC%A7%80-%EC%97%B0%EA%B2%B0%EB%90%98%EB%8A%94-%ED%9D%90%EB%A6%84)
 #### 스택 할당 및 vm_try_handle_fault 수정  
 * [setup_stack()](https://github.com/sihyun10/pintos-lab-vm/wiki/setup_stack())  
-* [vm_try_handle_fault()](https://github.com/sihyun10/pintos-lab-vm/wiki/vm_try_handle_fault())
+* [vm_try_handle_fault()](https://github.com/sihyun10/pintos-lab-vm/wiki/vm_try_handle_fault())  
+
+#### 오류 해결  
+* [오류 해결 (read_boundary.c 테스트)](https://github.com/sihyun10/pintos-lab-vm/wiki/%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-(read_boundary.c-%ED%85%8C%EC%8A%A4%ED%8A%B8))
