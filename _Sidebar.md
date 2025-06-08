@@ -36,4 +36,4 @@
 * [vm_try_handle_fault()](https://github.com/sihyun10/pintos-lab-vm/wiki/vm_try_handle_fault())  
 
 #### 오류 해결  
-* [read_boundary.c 테스트 오류](https://github.com/sihyun10/pintos-lab-vm/wiki/%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-(read_boundary.c-%ED%85%8C%EC%8A%A4%ED%8A%B8))
+* [read_boundary.c 테스트 오류](https://github.com/sihyun10/pintos-lab-vm/wiki/read_boundary.c-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%98%A4%EB%A5%98)
