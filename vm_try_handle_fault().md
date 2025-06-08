@@ -142,7 +142,7 @@ bool vm_try_handle_fault(struct intr_frame *f UNUSED, void *addr UNUSED,
 
 ---
 
-#### 여기까지 구현 후, `test` 돌려본 결과 - `60 of 141 tests failed.`  
+#### 여기까지 구현 후, `test` 돌려본 결과 - `59 of 141 tests failed.`  
 
 ```
 pass tests/userprog/args-none
@@ -171,7 +171,7 @@ pass tests/userprog/close-twice
 pass tests/userprog/close-bad-fd
 pass tests/userprog/read-normal
 pass tests/userprog/read-bad-ptr
-FAIL tests/userprog/read-boundary
+pass tests/userprog/read-boundary
 pass tests/userprog/read-zero
 pass tests/userprog/read-stdout
 pass tests/userprog/read-bad-fd
@@ -286,7 +286,7 @@ pass tests/threads/priority-sema
 pass tests/threads/priority-condvar
 pass tests/threads/priority-donate-chain
 FAIL tests/vm/cow/cow-simple
-60 of 141 tests failed.
+59 of 141 tests failed.
 ../../tests/Make.tests:28: recipe for target 'check' failed
 make: *** [check] Error 1
 ```
