@@ -10,10 +10,8 @@ Q. **`stack growth`** 유의사항
 
 - 스택의 최대 크기는 `1MB`이다.    
   - 즉, 유저 스택은 `USER_STACK`에서 최대 `1MB` 아래까지 확장 가능하다.  
-- 단순히 이 범위에 있다고 해서 무조건 `stack growth`가 허용되는건 아니다.  
-  - 접근한 주소가 `rsp`보다 낮은 쪽일 때만 `stack growth`를 고려한다.  
-  - 예외적으로 `rsp - 8` 조금 위쪽 주소에 접근하는 경우도 허용된다.  
-    - 이는 함수 호출 시 `push` 동작을 고려한 예외다.
+- 예외적으로 `rsp - 8` 주소에 접근하는 경우도 허용된다.  
+  - 이는 `push` 명령을 고려한 예외상황이다.
 
 ---
 
@@ -38,10 +36,10 @@ bool vm_try_handle_fault(struct intr_frame *f UNUSED, void *addr UNUSED,
 1. 페이지가 존재하지 않아야 한다 (`not_present == true`)   
 2. 유저 모드에서 발생한 페이지 폴트여야 한다 (`user == true`)   
    - 유저 스택은 유저 모드에서만 접근 가능하기 때문이다   
-3. fault 주소(`addr`)는 현재 유저 스택 포인터(`rsp`)보다 같거나 **낮은 주소**여야 한다   
+3. fault 주소(`addr`)는 현재 유저 스택 포인터(`rsp`)보다 같거나 **높은 주소**여야 한다   
    - 일반적으로 `addr >= rsp - 8`와 같은 범위를 허용한다 (`push` 고려)   
-4. fault 주소(`addr`)는 **USER_STACK보다 작아야** 한다 (스택은 USER_STACK 아래 방향으로 성장)   
-5. fault 주소(`addr`)는 **USER_STACK - 1MB보다 크거나 같아야** 한다. (최대 스택 크기 1MB 
+4. fault 주소(`addr`)는 **USER_STACK보다 작거나 같아야** 한다 (스택은 USER_STACK 아래 방향으로 성장)   
+5. fault 주소(`addr`)는 **USER_STACK - 1MB보다 크거나 같아야** 한다. (최대 스택 크기 1MB) 
 
 → 위 조건을 모두 만족할 경우, 해당 주소에 대해 `stack growth`를 수행한다.
 
@@ -119,7 +117,8 @@ if ((uintptr_t)addr >= (uintptr_t)STACK_LIMIT &&
 ```
 
 - Stack 영역 범위 제한 (최대 1MB)   
-- `rsp - 8` 이상 위치만 허용  
+- `rsp - 8` 이상 위치만 허용 (`addr >= rsp - 8`)   
+  - `addr == rsp - 8`인 경우 && `addr >= rsp` 인 경우를 합친거다. 
 
 ---
 
