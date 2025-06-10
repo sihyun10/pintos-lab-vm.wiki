@@ -41,5 +41,3 @@
 ---
 
 ### [**Stack Growth**]  
-* [vm_try_handle_fault()]  
-* [vm_stack_growth()]  
