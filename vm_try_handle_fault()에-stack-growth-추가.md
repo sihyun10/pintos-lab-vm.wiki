@@ -165,3 +165,9 @@ bool vm_try_handle_fault(struct intr_frame *f UNUSED, void *addr UNUSED,
   return false;
 }
 ```
+
+---
+
+#### `stack_growth` 하는 시점  
+
+![stack_growth 설명](https://github.com/user-attachments/assets/3b6f471c-dce6-414a-aca0-114127bf2733)
