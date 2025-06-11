@@ -114,4 +114,4 @@ lazy_load_segment(struct page *page, void *aux)
 - 프레임의 커널 가상 주소(`kva`)를 확보  
 - `file_read_at()`으로 파일 데이터로딩, 실패 시 메모리 해제 후 `false` 반환  
 - 남은 공간은 `memset()`으로 0으로 초기화  
-- `load_info` 해제 후 `true` 반환
+- `true` 반환
