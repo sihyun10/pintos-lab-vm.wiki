@@ -3,7 +3,11 @@
 ### [개념]  
 
 * [Virtual Memory (가상 메모리)](https://github.com/sihyun10/pintos-lab-vm/wiki/Virtual-Memory-(%EA%B0%80%EC%83%81-%EB%A9%94%EB%AA%A8%EB%A6%AC))  
-* [Anonymous Page](https://github.com/sihyun10/pintos-lab-vm/wiki/Anonymous-Page)
+* [Anonymous Page](https://github.com/sihyun10/pintos-lab-vm/wiki/Anonymous-Page)  
+
+### [발표 내용]  
+
+* [발표 자료 (Week 12‐13)](https://github.com/sihyun10/pintos-lab-vm/wiki/%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C-(Week-12%E2%80%9013))
 
 ---
 
