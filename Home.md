@@ -1,4 +1,6 @@
-## Week 12~13 Pintos Project 3 진행  
+## [Week 12~13] Pintos Project 3  
+
+과제를 진행하며 정리한 내용이며, 목차는 다음과 같다.  
 
 ### [개념]  
 
@@ -38,4 +40,15 @@
 #### 스택 할당 및 vm_try_handle_fault 수정
 
 - [setup_stack()](https://github.com/sihyun10/pintos-lab-vm/wiki/setup_stack())
+- [vm_try_handle_fault()](https://github.com/sihyun10/pintos-lab-vm/wiki/vm_try_handle_fault())
 
+#### 오류 해결  
+
+- [read_boundary.c 테스트 오류](https://github.com/sihyun10/pintos-lab-vm/wiki/read_boundary.c-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%98%A4%EB%A5%98)
+- [fork‐read.c 테스트 오류](https://github.com/sihyun10/pintos-lab-vm/wiki/fork%E2%80%90read.c-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%98%A4%EB%A5%98)
+
+---
+
+### [Stack Growth]
+
+- [vm_try_handle_fault()에 stack growth 추가](https://github.com/sihyun10/pintos-lab-vm/wiki/vm_try_handle_fault()%EC%97%90-stack-growth-%EC%B6%94%EA%B0%80)
